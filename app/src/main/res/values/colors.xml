@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="orange">#FF9800</color>
+    <color name="purple">#9C27B0</color>
+    <color name="light_grey">#F5F5F5</color>
+    <color name="grey_text">#757575</color>
+    <color name="blue_card">#2196F3</color>
+    <color name="green_card">#4CAF50</color>
+    <color name="light_orange">#FFE0B2</color>
+    <color name="light_green">#C8E6C9</color>
+    <color name="background_grey">#FAFAFA</color>
+    <color name="card_shadow">#1A000000</color>
+    <color name="divider_grey">#E0E0E0</color>
+    
+    <!-- NoorTech WiFi Colors -->
+    <color name="dark_blue">#1A237E</color>
+    <color name="dark_blue_bg">#0D1B2A</color>
+    <color name="teal_blue">#00BCD4</color>
+    <color name="light_blue">#03A9F4</color>
+    <color name="dark_grey">#263238</color>
+    <color name="input_bg">#F5F5F5</color>
+    <color name="yellow_mpesa">#FFC107</color>
+    <color name="green_renew">#4CAF50</color>
+    <color name="orange_new">#FF9800</color>
+    <color name="text_secondary">#9E9E9E</color>
+</resources>
