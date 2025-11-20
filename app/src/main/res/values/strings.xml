@@ -5,7 +5,7 @@
     <string name="username">Username</string>
     <string name="password">Password</string>
     <string name="login">Login</string>
-    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="admin_dashboard">NoorTech Admin</string>
     <string name="overview_management">Overview &amp; Management</string>
     <string name="summary_overview">Summary Overview</string>
     <string name="total_clients">Total Clients</string>

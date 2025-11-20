@@ -82,3 +82,5 @@ public class ClientAdapter extends RecyclerView.Adapter<ClientAdapter.ClientView
 
 
 
+
+
